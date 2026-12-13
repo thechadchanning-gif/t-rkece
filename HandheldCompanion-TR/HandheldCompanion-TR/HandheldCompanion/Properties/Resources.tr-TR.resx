@@ -1,0 +1,237 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <data name="AboutPage_About" xml:space="preserve">
+    <value>Hakkında</value>
+  </data>
+  <data name="AboutPage_AboutDescription" xml:space="preserve">
+    <value>El tipi oyun bilgisayarınızdaki oyun deneyimini geliştirmek için tasarlanmış dokunmatik arayüz ve Windows hizmeti.</value>
+  </data>
+  <data name="AboutPage_Accelerometer" xml:space="preserve">
+    <value>İvmeölçer</value>
+  </data>
+  <data name="AboutPage_Author" xml:space="preserve">
+    <value>Geliştirici</value>
+  </data>
+  <data name="AboutPage_Contributors" xml:space="preserve">
+    <value>Katkıda bulunanlar</value>
+  </data>
+  <data name="AboutPage_Description" xml:space="preserve">
+    <value>Açıklama</value>
+  </data>
+  <data name="AboutPage_Donate" xml:space="preserve">
+    <value>Bağış yap</value>
+  </data>
+  <data name="AboutPage_Gyrometer" xml:space="preserve">
+    <value>Jiroskop</value>
+  </data>
+  <data name="AboutPage_Inclinometer" xml:space="preserve">
+    <value>Eğimölçer</value>
+  </data>
+  <data name="AboutPage_NotApplicable" xml:space="preserve">
+    <value>Uygulanamaz</value>
+  </data>
+  <data name="AboutPage_RelatedLinks" xml:space="preserve">
+    <value>İlgili bağlantılar</value>
+  </data>
+  <data name="AboutPage_SensorExternal" xml:space="preserve">
+    <value>Harici</value>
+  </data>
+  <data name="AboutPage_SensorInternal" xml:space="preserve">
+    <value>Dahili</value>
+  </data>
+  <data name="AboutPage_SensorName" xml:space="preserve">
+    <value>Sensör adı</value>
+  </data>
+  <data name="AboutPage_SensorSpecification" xml:space="preserve">
+    <value>Sensör özellikleri</value>
+  </data>
+  <data name="AboutPage_Service" xml:space="preserve">
+    <value>Hizmet</value>
+  </data>
+  <data name="AboutPage_SourceCode" xml:space="preserve">
+    <value>Kaynak kodu</value>
+  </data>
+  <data name="AboutPage_Version" xml:space="preserve">
+    <value>Sürüm</value>
+  </data>
+  <data name="AboutPage_Wiki" xml:space="preserve">
+    <value>Wiki</value>
+  </data>
+  <data name="Administrator" xml:space="preserve">
+    <value>Yönetici</value>
+  </data>
+  <data name="ControllerPage_CloakDevice" xml:space="preserve">
+    <value>Fiziksel kontrolcüyü gizle</value>
+  </data>
+  <data name="ControllerPage_CloakDeviceDesc" xml:space="preserve">
+    <value>Fiziksel kontrolcünün diğer uygulamalara görünürlüğünü değiştirir</value>
+  </data>
+  <data name="ControllerPage_Connect" xml:space="preserve">
+    <value>Bağlan</value>
+  </data>
+  <data name="ControllerPage_Controller" xml:space="preserve">
+    <value>Kontrolcü</value>
+  </data>
+  <data name="ControllerPage_DeviceCloaking" xml:space="preserve">
+    <value>Kontrolcü gizleme</value>
+  </data>
+  <data name="ControllerPage_VirtualDeviceSettings" xml:space="preserve">
+    <value>Sanal cihaz ayarları</value>
+  </data>
+  <data name="ControllerPage_Disconnect" xml:space="preserve">
+    <value>Bağlantıyı kes</value>
+  </data>
+  <data name="ControllerPage_PhysicalDevices" xml:space="preserve">
+    <value>Fiziksel cihazlar</value>
+  </data>
+  <data name="ControllerPage_UncloakOnClose" xml:space="preserve">
+    <value>Kapatıldığında kontrolcüyü yeniden göster</value>
+  </data>
+  <data name="ControllerPage_UncloakOnCloseDesc" xml:space="preserve">
+    <value>Uygulama kapatıldığında tüm fiziksel kontrolcüleri yeniden görünür yapar</value>
+  </data>
+  <data name="ControllerPage_VibrationStrength" xml:space="preserve">
+    <value>Titreşim gücü</value>
+  </data>
+  <data name="ControllerPage_VibrationStrengthDesc" xml:space="preserve">
+    <value>Kontrolcünün titreşim gücünü değiştirir</value>
+  </data>
+  <data name="Hotkey_decreaseTDP" xml:space="preserve">
+    <value>TDP sınırını azalt</value>
+  </data>
+  <data name="Hotkey_decreaseTDPDesc" xml:space="preserve">
+    <value>Etkin sistem veya profil TDP değerini 1 watt azaltır</value>
+  </data>
+  <data name="Hotkey_fallbackInput" xml:space="preserve">
+    <value>Tetikleyiciyi belirlemek için basın</value>
+  </data>
+  <data name="Hotkey_fallbackOutput" xml:space="preserve">
+    <value>Klavye çıkışını belirlemek için basın</value>
+  </data>
+  <data name="Hotkey_increaseTDP" xml:space="preserve">
+    <value>TDP sınırını artır</value>
+  </data>
+  <data name="Hotkey_increaseTDPDesc" xml:space="preserve">
+    <value>Etkin sistem veya profil TDP değerini 1 watt artırır</value>
+  </data>
+  <data name="Hotkey_overlayGamepad" xml:space="preserve">
+    <value>3B kontrolcü görünümünü göster</value>
+  </data>
+  <data name="Hotkey_overlayTrackpads" xml:space="preserve">
+    <value>Sanal dokunmatik yüzeyleri göster</value>
+  </data>
+  <data name="Hotkey_quickTools" xml:space="preserve">
+    <value>Hızlı Araçlar penceresini göster</value>
+  </data>
+  <data name="Hotkey_Custom" xml:space="preserve">
+    <value>Özel kısayol</value>
+  </data>
+  <data name="Hotkey_Desktop" xml:space="preserve">
+    <value>Masaüstünü göster/gizle</value>
+  </data>
+  <data name="Hotkey_ESC" xml:space="preserve">
+    <value>Esc</value>
+  </data>
+  <data name="Hotkey_Expand" xml:space="preserve">
+    <value>Pencere / tam ekran arasında geçiş yap</value>
+  </data>
+  <data name="Hotkey_ButtonCommands" xml:space="preserve">
+    <value>Kılavuz düğmesi</value>
+  </data>
+  <data name="Hotkey_Keyboard" xml:space="preserve">
+    <value>Dokunmatik klavyeyi göster</value>
+  </data>
+  <data name="Hotkey_KillApp" xml:space="preserve">
+    <value>Uygulamayı zorla kapat</value>
+  </data>
+  <data name="Hotkey_Mainwindow" xml:space="preserve">
+    <value>Ana pencereyi göster/gizle</value>
+  </data>
+  <data name="Hotkey_TaskManager" xml:space="preserve">
+    <value>Görev Yöneticisi'ni aç</value>
+  </data>
+  <data name="Hotkey_Taskview" xml:space="preserve">
+    <value>Görev görünümünü aç</value>
+  </data>
+  <data name="Hotkey_suspendResumeTask" xml:space="preserve">
+    <value>Uygulamayı duraklat/devam ettir</value>
+  </data>
+  <data name="MainWindow_HandheldCompanion" xml:space="preserve">
+    <value>Handheld Companion</value>
+  </data>
+  <data name="MainWindow_navAbout" xml:space="preserve">
+    <value>Hakkında</value>
+  </data>
+  <data name="MainWindow_navController" xml:space="preserve">
+    <value>Kontrolcü</value>
+  </data>
+  <data name="MainWindow_navOverlay" xml:space="preserve">
+    <value>Kaplama</value>
+  </data>
+  <data name="MainWindow_navProfiles" xml:space="preserve">
+    <value>Profiller</value>
+  </data>
+  <data name="MainWindow_OK" xml:space="preserve">
+    <value>Tamam</value>
+  </data>
+  <data name="MainWindow_Settings" xml:space="preserve">
+    <value>Ayarlar</value>
+  </data>
+  <data name="OverlayPage_Alignment" xml:space="preserve">
+    <value>Hizalama</value>
+  </data>
+  <data name="OverlayPage_AlwaysOnTop" xml:space="preserve">
+    <value>Her zaman üstte</value>
+  </data>
+  <data name="OverlayPage_BackButton" xml:space="preserve">
+    <value>Geri</value>
+  </data>
+  <data name="OverlayPage_Color" xml:space="preserve">
+    <value>Arka plan rengi</value>
+  </data>
+  <data name="OverlayPage_ControllerOptions" xml:space="preserve">
+    <value>Kontrolcü seçenekleri</value>
+  </data>
+  <data name="OverlayPage_EmulatedController" xml:space="preserve">
+    <value>Emüle edilen kontrolcü</value>
+  </data>
+  <data name="OverlayPage_Opacity" xml:space="preserve">
+    <value>Saydamlık</value>
+  </data>
+  <data name="OverlayPage_Overlay" xml:space="preserve">
+    <value>Kaplama</value>
+  </data>
+  <data name="OverlayPage_OverlayModel" xml:space="preserve">
+    <value>Kaplama modeli</value>
+  </data>
+  <data name="OverlayPage_OverlayPreview" xml:space="preserve">
+    <value>Kaplama önizlemesi</value>
+  </data>
+  <data name="OverlayPage_RenderSettings" xml:space="preserve">
+    <value>Görüntüleme ayarları</value>
+  </data>
+  <data name="OverlayPage_Size" xml:space="preserve">
+    <value>Boyut</value>
+  </data>
+  <data name="ProcessEx_processResume" xml:space="preserve">
+    <value>Devam ettir</value>
+  </data>
+  <data name="ProcessEx_processSuspend" xml:space="preserve">
+    <value>Askıya al</value>
+  </data>
+  <data name="SettingsMode0_AdditionalSettings" xml:space="preserve">
+    <value>Ek ayarlar</value>
+  </data>
+  <data name="SettingsMode0_AimingDownSights" xml:space="preserve">
+    <value>Nişan alma hassasiyet çarpanı</value>
+  </data>
+  <data name="SettingsMode0_CameraOptions" xml:space="preserve">
+    <value>Kamera seçenekleri</value>
+  </data>
+  <data name="SettingsMode0_CustomResponseCurve" xml:space="preserve">
+    <value>Özel tepki eğrisi</value>
+  </data>
+  <data name="SettingsMode0_Sensitivity" xml:space="preserve">
+    <value>Hassasiyet</value>
+  </data>
+</root>
